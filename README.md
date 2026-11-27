@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Este repositório foi arquivado.** O gateway de referência agora vive no monorepo do PABIP, em [`pabip/apps/gateway`](https://github.com/protocolo-aberto-brasileiro-integracao/pabip/tree/main/apps/gateway), com o histórico de commits preservado. As imagens são publicadas em `ghcr.io/protocolo-aberto-brasileiro-integracao/pabip-gateway`. Issues e pull requests novos vão para o [pabip](https://github.com/protocolo-aberto-brasileiro-integracao/pabip).
+
 # pabip-gateway
 
 Implementação de referência de um gateway PABIP: uma ponte auto-hospedada
